@@ -71,3 +71,82 @@ A: No, users should not be allowed to edit a comment
 ### Vote Entity
 * number
 * sign
+
+## Relationships
+### Users and Communities
+A single user can belong to many communities
+
+A single community can have many users
+
+Therefore, this is a **many-to-many** relationship
+
+### Users and Posts
+A single user can have many posts
+
+A single post can only belong to one user
+
+Therefore, this is a **many-to-one** relationship
+
+### Users and Comments
+A single user can have many comments
+
+A single comment can only belong to one user
+
+Therefore, this is a **many-to-one** relationship
+
+### Users and Votes
+A single user can have many votes
+
+A single vote can only belong to one user
+
+Therefore, this is a **many-to-one** relationship
+
+### Communities and Posts
+A single community can have many posts
+
+A single post can only belong to one community
+
+Therefore, this is a **many-to-one** relationship
+
+### Communities and Comments
+A single community can have many comments
+
+A single comment can only belong to one community
+
+Therefore, this is a **many-to-one** relationship
+
+### Communities and Votes
+No relationship between communities and votes
+
+### Posts and Comments
+A single post can have multiple comments
+
+A single comment can only be for one post
+
+Therefore, this is a **many-to-one** relationship
+
+### Posts and Votes
+A single post can have multiple votes
+
+A single vote can only be for one post
+
+Therefore, this is a **many-to-one** relationship
+
+### Comment and Votes
+A single comment can have multiple votes
+
+A single vote can only be for one comment
+
+Therefore, this is a **many-to-one** relationship
+
+### Comments and Comments
+A single comment can have multiple comment responses
+
+A single response comment can only be for one comment
+
+Therefore, this is a **many-to-one** relationship
+
+### Schema Diagram
+![image](https://user-images.githubusercontent.com/39068407/107981413-425f3e80-6f7f-11eb-9cbd-20d0d7f52ca9.png)
+
+
